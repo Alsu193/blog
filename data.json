@@ -1,0 +1,24 @@
+{
+  "users": [
+    {
+      "id": 3,
+      "email": "alya@example.com",
+      "login": "alya",
+      "password": "adnf",
+      "createdAt": "2025-10-05T03:50:23.553646",
+      "updatedAt": "2025-10-05T03:50:23.553657"
+    }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "authorId": 3,
+      "title": "1ый пост",
+      "content": "тест :)",
+      "createdAt": "2025-10-05T03:59:24.779391",
+      "updatedAt": "2025-10-05T03:59:24.779401"
+    }
+  ],
+  "_next_user": 3,
+  "_next_post": 1
+}
